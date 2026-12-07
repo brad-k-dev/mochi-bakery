@@ -3,12 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>모찌 베이커리 · Mochi Bakery</title>
+<title>모찌 베이커리 · Mochi Bakery | 힐링 블록 퍼즐 게임</title>
 <meta name="description" content="말랑말랑 모찌를 쟁반에 올려 한 줄을 채우면 뿅! 다양한 맛과 동물 손님을 모으는 힐링 블록 퍼즐. / A cozy mochi block puzzle.">
-<meta property="og:title" content="모찌 베이커리 · Mochi Bakery">
+<meta property="og:title" content="모찌 베이커리 · Mochi Bakery | 힐링 블록 퍼즐 게임">
 <meta property="og:description" content="끌어다 놓으면 뿅! 힐링 블록 퍼즐 / Drag, drop, pop! A cozy block puzzle.">
-<meta property="og:image" content="icon.png">
-<meta name="apple-itunes-app" content="app-id=6822971808">
 <link rel="icon" href="icon-small.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jua&display=swap">
 <style>
@@ -51,6 +49,14 @@
   /* Traditional Chinese needs TC glyph shapes. */
   :lang(zh-Hant), .round:lang(zh-Hant) { font-family: "PingFang TC", -apple-system, sans-serif; }
 </style>
+<link rel="canonical" href="https://brad-k-dev.github.io/mochi-bakery/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Offtask Lab">
+<meta property="og:url" content="https://brad-k-dev.github.io/mochi-bakery/">
+<meta property="og:image" content="https://brad-k-dev.github.io/mochi-bakery/icon.png">
+<meta name="twitter:card" content="summary">
+<meta name="apple-itunes-app" content="app-id=6822971808">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "모찌 베이커리", "alternateName": "Mochi Bakery", "description": "끌어다 놓으면 뿅! 힐링 블록 퍼즐", "url": "https://brad-k-dev.github.io/mochi-bakery/", "installUrl": "https://apps.apple.com/app/id6822971808", "image": "https://brad-k-dev.github.io/mochi-bakery/icon.png", "operatingSystem": "iOS", "applicationCategory": "GameApplication", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "publisher": {"@type": "Organization", "name": "Offtask Lab", "url": "https://brad-k-dev.github.io/"}}</script>
 </head>
 <body data-lang="ko">
 <div class="wrap">
@@ -162,7 +168,7 @@
   </section>
 
   <footer>
-    © 2026 Brad Kim ·
+    © 2026 Brad Kim · <a href="https://brad-k-dev.github.io/">Offtask Lab</a> ·
     <a data-keep-lang href="privacy.html"><span lang="ko">개인정보처리방침</span><span lang="en">Privacy Policy</span><span lang="ja">プライバシーポリシー</span><span lang="zh-Hans">隐私政策</span><span lang="zh-Hant">隱私權政策</span></a> ·
     <a href="mailto:offtasklab@gmail.com">offtasklab@gmail.com</a>
   </footer>
@@ -171,7 +177,7 @@
   // Language: ?lang= → saved choice → browser language → Korean.
   (function () {
     var langs = ["ko", "en", "ja", "zh-Hans", "zh-Hant"];
-    var titles = { ko: "모찌 베이커리 · Mochi Bakery", en: "Mochi Bakery · 모찌 베이커리", ja: "もちベーカリー · Mochi Bakery", "zh-Hans": "麻薯烘焙坊 · Mochi Bakery", "zh-Hant": "麻糬烘焙坊 · Mochi Bakery" };
+    var titles = { ko: "모찌 베이커리 · Mochi Bakery | 힐링 블록 퍼즐 게임", en: "Mochi Bakery · 모찌 베이커리 | Cozy Block Puzzle", ja: "もちベーカリー · Mochi Bakery", "zh-Hans": "麻薯烘焙坊 · Mochi Bakery", "zh-Hant": "麻糬烘焙坊 · Mochi Bakery" };
     function saved() { try { return localStorage.getItem("lang"); } catch (e) { return null; } }
     function browser() {
       var id = navigator.language || "";
